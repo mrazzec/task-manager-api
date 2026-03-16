@@ -1,0 +1,4 @@
+# Local development: fallback JWT secret (do NOT use in production!)
+# Run with: spring.profiles.active=dev
+jwt:
+  secret: ${JWT_SECRET:dev-secret-key-min-32-bytes-for-hs256-algorithm}
